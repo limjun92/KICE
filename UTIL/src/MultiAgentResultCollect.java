@@ -32,6 +32,7 @@ public class MultiAgentResultCollect {
 	
     public static void main(String[] args) throws Exception {
         Map<String, Integer> policy = Map.of("A", 50, "B", 30, "C", 20);
+        System.out.println(policy.toString());
         int input = 100;
         ExecutorService executor = Executors.newFixedThreadPool(policy.size());
         Map<String, Future<Integer>> futures = new HashMap<>();
